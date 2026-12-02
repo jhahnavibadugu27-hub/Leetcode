@@ -30,6 +30,7 @@ This repository contains my solutions to LeetCode problems.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0219-contains-duplicate-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -77,6 +78,7 @@ This repository contains my solutions to LeetCode problems.
 | ------- |
 | [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0219-contains-duplicate-ii) |
 ## Counting
 |  |
 | ------- |
@@ -85,4 +87,8 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
