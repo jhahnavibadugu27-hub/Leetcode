@@ -28,6 +28,7 @@ This repository contains my solutions to LeetCode problems.
 | [0118-pascals-triangle](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -41,10 +42,12 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
 ## Tree
 |  |
 | ------- |
@@ -67,4 +70,16 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0607-sales-person](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0607-sales-person) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
