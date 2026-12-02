@@ -25,6 +25,7 @@ This repository contains my solutions to LeetCode problems.
 | [0066-plus-one](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0118-pascals-triangle](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0118-pascals-triangle) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,4 +55,8 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
