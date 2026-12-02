@@ -22,8 +22,13 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0066-plus-one](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0066-plus-one) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
