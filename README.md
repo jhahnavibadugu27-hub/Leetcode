@@ -29,6 +29,7 @@ This repository contains my solutions to LeetCode problems.
 | [0119-pascals-triangle-ii](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -43,6 +44,7 @@ This repository contains my solutions to LeetCode problems.
 | ------- |
 | [0088-merge-sorted-array](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0217-contains-duplicate) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -74,6 +76,7 @@ This repository contains my solutions to LeetCode problems.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0217-contains-duplicate) |
 ## Counting
 |  |
 | ------- |
