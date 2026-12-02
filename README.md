@@ -15,3 +15,15 @@ This repository contains my solutions to LeetCode problems.
 - Language: Java
 - Platform: LeetCode
 - Goal: Improve problem-solving and Data Structures & Algorithms skills.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/jhahnavibadugu27-hub/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+<!---LeetCode Topics End-->
